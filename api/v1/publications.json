@@ -1,5 +1,5 @@
 {
-  "count": 125,
+  "count": 126,
   "years": [
     {
       "year": 2018,
@@ -35,7 +35,7 @@
     },
     {
       "year": 2026,
-      "count": 13
+      "count": 14
     }
   ],
   "topics": [
@@ -52,12 +52,12 @@
       "count": 26
     },
     {
-      "topic": "Evapotranspiration",
+      "topic": "Drought",
       "count": 19
     },
     {
-      "topic": "Drought",
-      "count": 18
+      "topic": "Evapotranspiration",
+      "count": 19
     },
     {
       "topic": "Floods & extremes",
@@ -310,6 +310,23 @@
         "Drought",
         "Streamflow",
         "Remote sensing"
+      ],
+      "featured": 0
+    },
+    {
+      "id": "2026-faiz-global-drought-complexity-in-a-warming",
+      "year": 2026,
+      "title": "Global Drought Complexity in a Warming Climate: A concentric framework",
+      "authors": "Faiz, M. A., Ma, N., Liu, D., Zhang, Y., Fu, Q., Li, M., Zhang, L., Li, T., & Cui, S.",
+      "venue": "IEEE Geoscience and Remote Sensing Magazine",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1109/MGRS.2026.3733808",
+      "url": "",
+      "pdf_id": null,
+      "topics": [
+        "Drought"
       ],
       "featured": 0
     },
