@@ -1,5 +1,5 @@
 {
-  "count": 126,
+  "count": 127,
   "years": [
     {
       "year": 2018,
@@ -35,7 +35,7 @@
     },
     {
       "year": 2026,
-      "count": 14
+      "count": 15
     }
   ],
   "topics": [
@@ -60,11 +60,11 @@
       "count": 19
     },
     {
-      "topic": "Floods & extremes",
-      "count": 7
+      "topic": "Groundwater & storage",
+      "count": 8
     },
     {
-      "topic": "Groundwater & storage",
+      "topic": "Floods & extremes",
       "count": 7
     },
     {
@@ -327,6 +327,23 @@
       "pdf_id": null,
       "topics": [
         "Drought"
+      ],
+      "featured": 0
+    },
+    {
+      "id": "2026-huang-pumping-irrigation-has-dominated-groundwater",
+      "year": 2026,
+      "title": "Pumping irrigation has dominated groundwater storage decline in the West Ordos Region",
+      "authors": "Huang, Z., Su, J., Ma, N., Tian, J., Zhang, X., Luo, Y., Miao, P., Liu, Z., Ma, Z., Tian, D., & Zhang, Y.",
+      "venue": "Advances in Earth Science",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.11867/j.issn.1001-8166.2026.067",
+      "url": "",
+      "pdf_id": null,
+      "topics": [
+        "Groundwater & storage"
       ],
       "featured": 0
     },
