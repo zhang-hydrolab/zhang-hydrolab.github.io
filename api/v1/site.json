@@ -22,6 +22,13 @@
   },
   "site.featured_research": [
     {
+      "doi": "10.1126/science.aei2575",
+      "news_id": "2026-science-surface-water-decline",
+      "image_id": "e83c5a65aa57bb92",
+      "finding_en": "Assimilated streamflow from 150 large basins and satellite data for over 1.2 million lakes and reservoirs show that global streamflow and surface water storage fell together during the 2023–2024 record warmth, the largest drop since 1991, driven by concurrent El Niño and tropical North Atlantic warming.",
+      "finding_zh": "同化 150 个大型流域径流与 120 余万个湖库遥感数据，揭示 2023—2024 年创纪录增温期间全球径流与地表活跃水体蓄水量同步骤降，降幅为 1991 年以来最大，主要由厄尔尼诺与热带北大西洋同步增暖共同驱动。"
+    },
+    {
       "doi": "10.1038/s41561-025-01897-9",
       "news_id": "2026-nature-geoscience-water-cycle",
       "image_id": "1f65a86024c625cd",
