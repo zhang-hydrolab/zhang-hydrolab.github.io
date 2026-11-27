@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "contentHash": "e7ce5144a850a81ad980b2455786afab11e080005dbeea9f381eb13d43cd4db4",
-  "updatedAt": "2026-11-26T14:37:16.160Z",
+  "contentHash": "003afb7b6e9213978be0d4f6bf9e80208bce9bbfe753b876b80e94b9f32854c6",
+  "updatedAt": "2026-11-27T04:38:06.945Z",
   "counts": {
     "people": 31,
     "alumni": 15,
-    "publications": 127,
+    "publications": 128,
     "news": 20,
     "datasets": 5,
     "models": 3,

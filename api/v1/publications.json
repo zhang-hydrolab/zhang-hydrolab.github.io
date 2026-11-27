@@ -1,5 +1,5 @@
 {
-  "count": 127,
+  "count": 128,
   "years": [
     {
       "year": 2018,
@@ -35,7 +35,7 @@
     },
     {
       "year": 2026,
-      "count": 15
+      "count": 16
     }
   ],
   "topics": [
@@ -45,7 +45,7 @@
     },
     {
       "topic": "Streamflow",
-      "count": 30
+      "count": 31
     },
     {
       "topic": "Remote sensing",
@@ -53,7 +53,7 @@
     },
     {
       "topic": "Drought",
-      "count": 19
+      "count": 20
     },
     {
       "topic": "Evapotranspiration",
@@ -85,6 +85,24 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-zhang-abrupt-surface-water-decline-during",
+      "year": 2026,
+      "title": "Abrupt surface water decline during 2023–2024 record warming",
+      "authors": "Zhang, Y., Wang, X., Xia, J., Li, C., Li, X., Xu, Z., Tian, J., Zhao, G., Xie, Y., Zhang, X., Ma, N., Wei, H., Huang, Q., Wang, L., Chaffe, P. L. B., Destouni, G., Chiew, F. H. S., Murray, A. M., Yuan, X., Sutanudjaja, E. H., McPhee, J., Mishra, S., Sivapalan, M., & Blöschl, G.",
+      "venue": "Science",
+      "volume": "394",
+      "issue": "6827",
+      "pages": "1027–1032",
+      "doi": "10.1126/science.aei2575",
+      "url": "",
+      "pdf_id": null,
+      "topics": [
+        "Streamflow",
+        "Drought"
+      ],
+      "featured": 1
+    },
     {
       "id": "2026-xie-predicting-root-zone-soil-moisture-using",
       "year": 2026,
