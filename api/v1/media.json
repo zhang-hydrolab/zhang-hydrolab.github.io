@@ -1,6 +1,36 @@
 {
-  "count": 119,
+  "count": 122,
   "items": [
+    {
+      "id": "7e6cfb6ee5ea2fd3",
+      "sha256": "7e6cfb6ee5ea2fd385a48f0ef2b7d1d4f10107f255cc482039a34f0085e71919",
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "bytes": 67063,
+      "filename": "2026-science-surface-water-fig3.jpg",
+      "alt_en": "Ocean–atmosphere coupling behind the 2023–2024 South American drought",
+      "alt_zh": "南美洲 2023—2024 年干旱的海气耦合机制"
+    },
+    {
+      "id": "b642691b9aeead47",
+      "sha256": "b642691b9aeead4794f2e2b36b912c17cfc64a3c1f5866757a697894ac0dd777",
+      "ext": "png",
+      "mime": "image/png",
+      "bytes": 209339,
+      "filename": "2026-science-surface-water-fig2.png",
+      "alt_en": "Relative contributions of precipitation, evapotranspiration and storage change to the 2023–2024 streamflow change, by basin and continent",
+      "alt_zh": "2023—2024 年降水、蒸散发与水储量变化对径流变化的相对贡献及各大洲统计"
+    },
+    {
+      "id": "e83c5a65aa57bb92",
+      "sha256": "e83c5a65aa57bb92283a36af09ca00c26aad0e38883aa8d14b96ff6b513b9fce",
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "bytes": 151389,
+      "filename": "2026-science-surface-water-fig1.jpg",
+      "alt_en": "Global streamflow and lake and reservoir storage anomalies in 1991–2025, and basin streamflow anomalies in 2023–2024, from the laboratory research news",
+      "alt_zh": "1991—2025 年全球径流与湖库蓄水量距平及 2023—2024 年流域径流距平（实验室科研快讯）"
+    },
     {
       "id": "ebea0c23583edacb",
       "sha256": "ebea0c23583edacb45ebb1883fe93a4269c5426460f9fea4a33204ce14d30ff6",
