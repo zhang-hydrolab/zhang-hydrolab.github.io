@@ -208,7 +208,7 @@ export function dataPage(ctx) {
         </article>`,
       )}
     </div>`;
-  return layout(ctx, { page: 'data', title: 'Data', description: 'Open global and regional evapotranspiration, GPP and terrestrial water storage datasets: PML_v2, PML_v2.2, PML_v2-China, GRACE-Transformer-Gap and ET-WB.', body, path: '/data.html' });
+  return layout(ctx, { page: 'data', title: 'Data', description: 'Open global and regional evapotranspiration, GPP and terrestrial water storage datasets: PML_v2, PML_v2.2, PML_v2-China, GRACE-Transformer-Gap, ET-WB and CR_v3.0.', body, path: '/data.html' });
 }
 
 /* ---------- Models ---------- */
@@ -248,7 +248,7 @@ export function modelsPage(ctx) {
         </article>`,
       )}
     </div>`;
-  return layout(ctx, { page: 'models', title: 'Models', description: 'Models from the Large Scale Hydrology group, including CAS-Canglong, PML_V2 and the complementary-relationship model CR_v3.0.', body, path: '/models.html' });
+  return layout(ctx, { page: 'models', title: 'Models', description: 'Models from the Large Scale Hydrology group, including CAS-Canglong and PML_V2.', body, path: '/models.html' });
 }
 
 /* ---------- People ---------- */
