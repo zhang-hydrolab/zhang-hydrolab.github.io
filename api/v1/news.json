@@ -1,5 +1,5 @@
 {
-  "count": 21,
+  "count": 17,
   "items": [
     {
       "id": "2026-science-surface-water-decline",
@@ -112,62 +112,6 @@
       "source_url": "https://mp.weixin.qq.com/s/PDXnmGxdtf7s6tiiLtA_QA",
       "cover_id": "b44e882cb97a6cce",
       "featured": 1
-    },
-    {
-      "id": "2026-ning-ma-nsfc-category-b",
-      "year": 2026,
-      "date": "2026-08-26",
-      "category": "award",
-      "title_en": "Ning Ma receives NSFC Young Scientists Fund (Category B)",
-      "title_zh": "马宁获青年科学基金项目（B 类）资助",
-      "summary_en": "The 2026 award (Category B, formerly the Excellent Young Scientists Fund) supports a researcher working on hydrological processes.",
-      "summary_zh": "2026 年获国家自然科学基金青年科学基金项目（B 类，原优秀青年科学基金项目）资助，研究聚焦蒸散发过程与机理、陆面过程观测与模拟、生态水文和遥感水文。",
-      "body_md": "**2026 年度基金资助进展：马宁（Ning Ma）获得国家自然科学基金青年科学基金项目（B 类，原优秀青年科学基金项目）资助。**\n\n## 研究者简介\n\n马宁为中国科学院地理科学与资源研究所副研究员。他关注地表水文过程，结合观测、模型与遥感方法研究陆气水热交换及水循环对气候变化的响应。\n\n## 研究方向\n\n蒸散发过程与机理、陆面过程观测与模拟、生态水文和遥感水文。\n\n## 相关研究\n\n[Hydrological Responses to Warming: Insights From Centennial-Scale Terrestrial Evapotranspiration Estimates](https://doi.org/10.1029/2025WR041001)\n\n[研究者主页](https://igsnrr.cas.cn/sourcedb/zw/zjrck/ysdw_fyjy/yjdw_ldsxh/202303/t20230331_6722402.html)",
-      "source_url": "",
-      "cover_id": "e249b075b6508178",
-      "featured": 0
-    },
-    {
-      "id": "2026-faiz-foreign-young-scientists-category-b",
-      "year": 2026,
-      "date": "2026-08-26",
-      "category": "award",
-      "title_en": "Muhammad Abrar Faiz receives NSFC funding for foreign young scholars (Category B)",
-      "title_zh": "费辞获外国青年 B 类项目资助",
-      "summary_en": "The 2026 award supports a researcher working on hydro-climate extremes.",
-      "summary_zh": "2026 年获外国青年 B 类项目资助，研究聚焦水文气候极端事件、径流变化、干旱监测与水文模拟。",
-      "body_md": "**2026 年度基金资助进展：费辞（Muhammad Abrar Faiz）获得外国青年 B 类项目资助。**\n\n## 研究者简介\n\n费辞为课题组校友，现任东北农业大学教授。他的研究围绕区域气候变化下的水文响应、径流变异、干旱指数及生态系统响应展开，并持续与团队开展合作。\n\n## 研究方向\n\n水文气候极端事件、径流变化、干旱监测与水文模拟。\n\n## 相关研究\n\n[Baseflow dominates river flow during droughts across the global streamflow network](https://doi.org/10.1038/s43247-026-04107-5)",
-      "source_url": "",
-      "cover_id": "3042469c0a131f5b",
-      "featured": 0
-    },
-    {
-      "id": "2026-xian-wang-nsfc-category-c",
-      "year": 2026,
-      "date": "2026-08-26",
-      "category": "award",
-      "title_en": "Xian Wang receives NSFC Young Scientists Fund (Category C)",
-      "title_zh": "王显获青年科学基金项目（C 类）资助",
-      "summary_en": "The 2026 award supports a researcher working on ai for hydrology.",
-      "summary_zh": "2026 年获青年科学基金项目（C 类）资助，研究聚焦人工智能水文学、水文过程模拟与预测。",
-      "body_md": "**2026 年度基金资助进展：王显（Xian Wang）获得青年科学基金项目（C 类）资助。**\n\n## 研究者简介\n\n王显为中国科学院地理科学与资源研究所博士后，聚焦人工智能与水文学的融合，研究如何提升水文过程模拟与预测能力。\n\n## 研究方向\n\n人工智能水文学、水文过程模拟与预测。\n\n## 相关研究\n\n[Satellite data-driven estimation of daily and 500 m net ecosystem exchange over China during 2003–2020](https://doi.org/10.1016/j.rse.2025.115047)",
-      "source_url": "",
-      "cover_id": "8f5e4945ec1ad89d",
-      "featured": 0
-    },
-    {
-      "id": "2026-zhenwu-xu-nsfc-category-c",
-      "year": 2026,
-      "date": "2026-08-26",
-      "category": "award",
-      "title_en": "Zhenwu Xu receives NSFC Young Scientists Fund (Category C)",
-      "title_zh": "许振武获青年科学基金项目（C 类）资助",
-      "summary_en": "The 2026 award supports a researcher working on hydroclimate; ecohydrology.",
-      "summary_zh": "2026 年获青年科学基金项目（C 类）资助，研究聚焦水文气候极端事件、生态水文与水文系统韧性。",
-      "body_md": "**2026 年度基金资助进展：许振武（Zhenwu Xu）获得青年科学基金项目（C 类）资助。**\n\n## 研究者简介\n\n许振武为中国科学院地理科学与资源研究所博士后，2024 年于中国科学院大学获得博士学位，博士期间曾赴维也纳工业大学接受联合研究训练。他整合卫星观测、实测资料与分布式生态水文模型，研究干旱、野火及人类活动扰动下的水文响应，并参与 PML 蒸散发与生产力模型的数据和方法开发。\n\n## 研究方向\n\n水文气候极端事件、生态水文与水文系统韧性。\n\n## 相关研究\n\n[Satellite evidence of unequal basin-scale recovery from severe droughts](https://doi.org/10.1093/nsr/nwag624)\n\n[研究者主页](https://xuzhenwu.github.io/)",
-      "source_url": "",
-      "cover_id": "a41f260ea75d6adf",
-      "featured": 0
     },
     {
       "id": "2026-xuanze-zhang-afm-editor",
