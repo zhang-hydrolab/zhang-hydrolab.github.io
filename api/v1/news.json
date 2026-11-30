@@ -1,5 +1,5 @@
 {
-  "count": 17,
+  "count": 16,
   "items": [
     {
       "id": "2026-science-surface-water-decline",
@@ -27,20 +27,6 @@
       "body_md": "**2026 年 10 月 27 日**，AI4Climate 全球青年气候解决方案挑战赛公布获奖名单。来自中国科学院地理科学与资源研究所的 **中科苍龙团队** 凭借“一种风场嵌入和物理方程约束的 AI 水文气象大模型”项目，获得 **最佳气候解决方案奖**，奖金 10,000 元。\n\n## 面向 2—6 周水文气象风险\n\n项目融合风场特征与物理方程约束，将人工智能方法与水文气象机制结合，面向未来 2—6 周的风险开展预测，探索为中期风险研判与防灾减灾提供支持。\n\n## 关于赛事\n\nAI4Climate 是 2026 年 Sci2U 科普大会的核心活动之一，鼓励青年团队围绕具体气候问题开发可运行、可验证的 AI 解决方案。赛事由浙江省沈括科普基金会、浙江省科普联合会、深求社区主办，杭州市人工智能开源生态学院和 Datawhale 联合主办。\n\n[赛事官网](https://ai4climate.world/) · [中科苍龙](https://canglong.earth/)",
       "source_url": "https://mp.weixin.qq.com/s/176ME6WED9gCh4IHqmzf_A",
       "cover_id": "42e75a8ccb60b52b",
-      "featured": 1
-    },
-    {
-      "id": "2026-longhao-wang-cast-doctoral-program",
-      "year": 2026,
-      "date": "2026-10-22",
-      "category": "award",
-      "title_en": "Longhao Wang selected for the CAST 2026 doctoral student talent development program",
-      "title_zh": "王龙浩入选 2026 年中国科协青年科技人才培育工程博士生专项计划",
-      "summary_en": "The doctoral researcher works on physically constrained AI and sub-seasonal to seasonal hydrometeorological prediction.",
-      "summary_zh": "王龙浩聚焦物理约束人工智能及次季节—季节水文气象预报，入选中国科协博士生专项培育计划。",
-      "body_md": "**2026 年 10 月 22 日**，课题组博士研究生 **王龙浩（Longhao Wang）** 入选 **2026 年中国科协青年科技人才培育工程博士生专项计划**。\n\n## 研究方向\n\n王龙浩为中国科学院地理科学与资源研究所自然地理学博士研究生，导师为张永强研究员。他关注深度学习与物理过程的结合，研究方向包括次季节—季节（S2S）预报、GRACE 陆地水储量、蒸散发及物理约束人工智能。\n\n## 相关研究\n\n王龙浩与张选泽共同作为第一作者，在 Advanced Science 发表中科苍龙全球海温预报研究，探索利用三维 Transformer 提升海温及 ENSO 预报能力。\n\n[个人主页](https://giswlh.github.io/) · [相关论文](https://doi.org/10.1002/advs.78271)\n\n![王龙浩入选中国科协博士生专项计划的通知](media:2c4c526e977cb5a1)",
-      "source_url": "",
-      "cover_id": "cefd1e3570c10512",
       "featured": 1
     },
     {
