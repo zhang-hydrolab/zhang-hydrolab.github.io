@@ -5,7 +5,7 @@ import { ROLES } from './entities.mjs';
 
 const ROLE_LABELS = {
   pi: { en: 'Principal Investigator', zh: '团队负责人' },
-  co_pi: { en: 'Co-PI', zh: '科研人员' },
+  co_pi: { en: 'Staff', zh: '科研人员' },
   postdoc: { en: 'Postdoc', zh: '博士后' },
   phd: { en: 'Ph.D. Students', zh: '博士研究生' },
   master: { en: 'Master Students', zh: '硕士研究生' },
